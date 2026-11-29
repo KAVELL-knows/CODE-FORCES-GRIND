@@ -1,0 +1,9 @@
+#1850A. To My Critics
+t = int(input())
+for i in range(t):
+    a, b, c = list(map(int, input().split()))
+    highest = max(a+b, a+c, b+c)
+    if highest >= 10:
+        print("YES")
+    else:
+        print("NO")
