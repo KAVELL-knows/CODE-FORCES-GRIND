@@ -1,0 +1,6 @@
+1366A. Shovels and Swords
+t = int(input())
+ 
+for i in range(t):
+    a, b = list(map(int, input().split()))
+    print(min(a, b, (a + b) // 3))
