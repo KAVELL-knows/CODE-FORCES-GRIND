@@ -1,0 +1,12 @@
+#758A. Holiday Of Equality
+t = int(input())
+burles = list(map(int, input().split()))
+highest = max(burles)
+
+count = 0
+
+for i in burles:
+    needed = highest - i
+    count += needed 
+
+print(count)
