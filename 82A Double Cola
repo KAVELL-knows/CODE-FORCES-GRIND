@@ -1,0 +1,15 @@
+#82A. Double Cola
+n = int(input())
+names = ["Sheldon", "Leonard", "Penny", "Rajesh", "Howard"]
+total = 0
+j = 1
+
+while total < n:
+    total += j * 5
+    j *= 2
+
+j //= 2
+total -= j * 5
+
+left = n - total
+print(names[(left - 1) // j])
