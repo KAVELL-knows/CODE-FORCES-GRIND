@@ -1,0 +1,12 @@
+#919B. Perfect Number
+k = int(input())
+count = 0
+current = 19
+
+while True:
+    if sum(int(d) for d in str(current)) == 10:
+        count += 1
+        if count == k:
+            print(current)
+            break
+    current += 9
