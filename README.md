@@ -662,4 +662,29 @@ Use code with caution.
 • It returns the 0-based index (starting count from 0) where the match begins.
 • If the word isn't found anywhere, .find() automatically returns -1.
 
+03/12/2026
+This code takes names and numbers, puts them in a dictionary 
+and outputs the most frequent name occurring.
+
+Pay attention to how it took the most frequent and how I created the dictionary 
+
+n = int(input())
+phonebook = {}  
+
+for _ in range(n):
+    name, number = input().split()
+    phonebook[number] = name  
+
+t = int(input())
+numbers = []
+
+for _ in range(t):
+    num = input().strip()
+    numbers.append(num)
+
+most_frequent = max(set(numbers), key=lambda x: (numbers.count(x), -int(x)))
+
+if most_frequent in phonebook:
+    print(phonebook[most_frequent])
+
 
