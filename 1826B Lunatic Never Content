@@ -1,0 +1,15 @@
+#1826B. Lunatic Never Content
+import math
+
+t = int(input())
+for j in range(t):
+    n = int(input())
+    a = list(map(int, input().split()))
+
+    difference = []
+    for i in range(n // 2):
+        x = abs(a[i] - a[n - 1 - i])
+        difference.append(x)
+    ans = math.gcd(*difference)
+
+    print(ans)
