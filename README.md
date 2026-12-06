@@ -688,3 +688,34 @@ if most_frequent in phonebook:
     print(phonebook[most_frequent])
 
 
+06/12/2026
+
+
+s = input()
+pattern = input()
+words = s.split()
+
+if len(pattern) != len(words):
+    return False
+
+mapping = {}
+reverse = {}
+
+for i, j in zip(pattern, words):
+
+    if i in mapping:
+        if mapping[i] != j:
+            return False
+    else:
+        mapping[i] = j
+
+        if j in reverse:
+            if reverse[j] != i:
+            return False
+        else:
+            reverse[j] = i
+
+return True
+
+
+zip() allows you to iterate through two (or more) lists/strings simultaneously, pairing elements at the same index.
