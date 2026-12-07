@@ -1,0 +1,14 @@
+t = int(input())
+
+for _ in range(t):
+    a, b, x, y, n = list(map(int, input().split()))
+    
+    sub_a = min(n, a - x)
+    a1 = a - sub_a
+    b1 = b - min(n - sub_a, b - y)
+    
+    sub_b = min(n, b - y)
+    b2 = b - sub_b
+    a2 = a - min(n - sub_b, a - x)
+    
+    print(min(a1 * b1, a2 * b2))
