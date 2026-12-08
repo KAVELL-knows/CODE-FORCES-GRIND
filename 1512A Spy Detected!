@@ -1,0 +1,15 @@
+#1512A. Spy Detected!
+t = int(input())
+for i in range(t):
+    hashmap = {}
+ 
+    n = int(input())
+    num = list(map(int, input().split()))
+ 
+    for number in num:
+        hashmap[number] = hashmap.get(number, 0) + 1
+ 
+    for index, number in enumerate(num):
+        if hashmap[number] == 1:
+            print(index + 1)
+ 
