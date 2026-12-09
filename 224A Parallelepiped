@@ -1,0 +1,8 @@
+#224A. Parallelepiped
+
+A1, A2, A3 = list(map(int, input().split()))
+a = ((A1 * A2)/A3)**0.5
+b = A1 / a
+c = A3 / a
+
+print(int(4 * (a + b + c)))
