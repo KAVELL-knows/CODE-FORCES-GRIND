@@ -719,3 +719,16 @@ return True
 
 
 zip() allows you to iterate through two (or more) lists/strings simultaneously, pairing elements at the same index.
+
+
+10/12/2026
+
+What to do when Python is dividing numbers
+
+
+x = int(input())
+y = int(input())
+
+area = x * y
+decimals = ["00", "25", "50", "75"]
+print(f"{area // 4}.{decimals[area % 4]}")
