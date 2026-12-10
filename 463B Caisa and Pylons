@@ -1,0 +1,15 @@
+#463B. Caisa and Pylons
+n = int(input())
+nums = list(map(int, input().split()))
+
+money = nums[0]
+energy = 0
+
+for i in range(1, n):
+    diff = nums[i] - nums[i - 1]
+    energy -= diff
+    if energy < 0:
+        money += abs(energy)
+        energy = 0
+
+print(money)
