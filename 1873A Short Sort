@@ -1,0 +1,9 @@
+#1873A. Short Sort
+t = int(input())
+
+for i in range(t):
+    letters = list(input())
+    if letters[0] == "a" or letters[1] == "b" or letters[2] == "c":
+        print("YES")
+    else:
+        print("NO")
