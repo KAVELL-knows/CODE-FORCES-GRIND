@@ -1,0 +1,12 @@
+#1829A. Love Story
+
+t = int(input())
+code = 'codeforces'
+
+for i in range(t):
+    count = 0 
+    word = input()
+    for i in range(10):
+        if word[i] != code[i]:
+            count += 1
+    print(count)
