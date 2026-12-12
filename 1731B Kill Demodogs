@@ -1,0 +1,8 @@
+#1731B. Kill Demodogs
+MOD = 10**9 + 7
+t = int(input())
+
+for _ in range(t):
+    n = int(input())
+    ans = n * (n + 1) * (4 * n - 1) // 6
+    print((2022 * ans) % MOD)
