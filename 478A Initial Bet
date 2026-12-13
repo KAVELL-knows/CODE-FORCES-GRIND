@@ -1,0 +1,7 @@
+#478A. Initial Bet
+nums = list(map(int, input().split()))
+total = sum(nums)
+if total % 5 == 0 and total != 0 :
+    print(total // 5)
+else:
+    print("-1")
