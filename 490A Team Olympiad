@@ -1,0 +1,21 @@
+#490A. Team Olympiad
+n = int(input())
+nums = list(map(int, input().split()))
+
+ones = []
+twos = []
+threes = []
+
+for index, skill in enumerate(nums, start=1):
+    if skill == 1:
+        ones.append(index)
+    elif skill == 2:
+        twos.append(index)
+    else:
+        threes.append(index)
+
+lowest = min(len(ones), len(twos), len(threes))
+print(lowest)
+
+for i in range(lowest):
+    print(ones[i], twos[i], threes[i])
