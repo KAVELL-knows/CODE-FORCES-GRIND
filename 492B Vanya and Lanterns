@@ -1,0 +1,14 @@
+#492B. Vanya and Lanterns
+n, l = list(map(int, input().split()))
+nums = list(map(int, input().split()))
+nums.sort()
+
+answer  = []
+for i in range(n - 1):
+    difference = (nums[i + 1] - nums[i])/2
+    answer.append(difference)
+
+answer.append(nums[0])
+answer.append(l - nums[-1])
+radius = max(answer)
+print(f"{radius:.10f}") 
