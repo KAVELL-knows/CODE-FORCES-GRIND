@@ -1,0 +1,15 @@
+#1901A. Line Trip
+t = int(input())
+for i in range(t):
+
+    answer = []
+
+    n, x = list(map(int, input().split()))
+    nums = list(map(int, input().split()))
+    for i in range(n - 1):
+        difference = nums[i + 1] - nums[i]
+        answer.append(difference)
+
+    answer.append( 2* (x- nums[-1]))
+    answer.append(nums[0])
+    print(max(answer))
