@@ -1,0 +1,8 @@
+#466A. Cheap Travel
+
+n, m, a, b = list(map(int, input().split()))
+first = a * n 
+second = ((n // m ) + 1 ) * b 
+third = ((n // m) * b) + ((n % m) * a)
+
+print(min(third, second, first))
