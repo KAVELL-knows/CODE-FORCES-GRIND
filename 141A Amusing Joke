@@ -1,0 +1,17 @@
+#141A. Amusing Joke
+
+first = input().upper()
+second = input().upper()
+third = input().upper()
+forth = first + second
+unique = set(forth)
+
+if len(first) + len(second) != len(third):
+    print("NO")
+else:
+    for i in unique:
+        if forth.count(i) != third.count(i):
+            print("NO")
+            break
+    else:
+        print("YES")
