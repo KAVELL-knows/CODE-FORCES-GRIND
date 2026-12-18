@@ -1,0 +1,9 @@
+#1903A. Halloumi Boxes
+t = int(input())
+for i in range(t):
+    a, b = map(int, input().split())
+    nums = list(map(int, input().split()))
+    if b == 1 and nums != sorted(nums):
+        print("NO")
+    else:
+        print("YES")
