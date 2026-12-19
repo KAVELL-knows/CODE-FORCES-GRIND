@@ -1,0 +1,10 @@
+#732A. Buy a Shovel
+k, r = list(map(int, input().split()))
+i = 1
+while True:
+    number = k * i
+    if number % 10 == 0 or (number - r) % 10 == 0:
+        print(i)
+        break
+    else:
+        i += 1
