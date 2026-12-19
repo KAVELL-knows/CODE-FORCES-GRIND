@@ -1,0 +1,12 @@
+#9A. Die Roll
+
+from fractions import Fraction
+
+y, w = list(map(int, input().split()))
+numerator = 7 - max(y, w)
+if numerator == 6:
+    print("1/1")
+elif numerator <= 0:
+    print("0/1")
+else:
+    print(Fraction(numerator, 6))
