@@ -1,0 +1,19 @@
+#514A. Chewbaсca and Number
+n = input()
+answer = []
+
+start = 1
+
+if n[0] == "9":
+    answer.append("9")
+else:
+    start = 0
+
+for i in range(start, len(n)):
+    if int(n[i]) > 4:
+        w = 9 - int(n[i])
+        answer.append(str(w))
+    else:
+        answer.append(str(n[i]))
+
+print("".join(answer))
