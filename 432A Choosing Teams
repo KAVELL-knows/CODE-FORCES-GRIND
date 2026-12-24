@@ -1,0 +1,10 @@
+#432A. Choosing Teams
+n, k = list(map(int, input().split()))
+nums = list(map(int, input().split()))
+count = 0
+difference = 5 - k
+for i in range(n):
+    if nums[i] <= difference:
+        count += 1
+
+print(count//3) 
