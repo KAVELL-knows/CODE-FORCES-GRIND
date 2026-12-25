@@ -1,0 +1,15 @@
+t = int(input())
+
+for _ in range(t):
+    n, m = map(int, input().split())
+    x = input()
+    s = input()
+    
+    ans = -1
+    for ops in range(6):
+        if s in x:
+            ans = ops
+            break
+        x += x
+        
+    print(ans)
