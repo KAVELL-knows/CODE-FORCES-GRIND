@@ -1,0 +1,7 @@
+#1367A. Short Substrings
+
+t = int(input())
+for i in range(t):
+    s = input()
+    a = s[0] + s[1::2]
+    print(a)
