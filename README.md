@@ -732,3 +732,18 @@ y = int(input())
 area = x * y
 decimals = ["00", "25", "50", "75"]
 print(f"{area // 4}.{decimals[area % 4]}")
+
+
+
+25/12/2026
+
+#1367A. Short Substrings
+
+s = input()
+a = s[0] + s[1::2]
+
+string[start : stop : step]
+
+• 1 (start): Begin slicing at index 1 (the second character of s).
+• Empty middle (stop): Because there is no number between the two colons, Python slices all the way to the very end of the string.
+• 2 (step): Skip every other character, taking steps of 2 (indices 1, 3, 5, 7, etc.).
