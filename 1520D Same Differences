@@ -1,0 +1,18 @@
+#1520D. Same Differences
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    a = list(map(int, input().split()))
+    
+    freq = {}
+    count = 0
+    
+    for i in range(n):
+        diff = a[i] - i
+        if diff in freq:
+            count += freq[diff]
+            freq[diff] += 1
+        else:
+            freq[diff] = 1
+            
+    print(count)
