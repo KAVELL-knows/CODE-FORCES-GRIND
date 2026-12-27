@@ -1,0 +1,16 @@
+n, k = map(int, input().split())
+trail = input().strip()
+
+speed = k
+walk_sections = 0
+
+for ch in trail:
+    if ch == "U":
+        speed = max(0, speed - 1)
+    elif ch == "D":
+        speed += 1
+
+    if speed == 0:
+        walk_sections += 1
+
+print(walk_sections)
