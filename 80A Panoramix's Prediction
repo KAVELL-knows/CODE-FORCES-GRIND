@@ -1,0 +1,21 @@
+#80A. Panoramix's Prediction
+n, m = map(int, input().split())
+
+next_prime = 0
+
+for num in range(n + 1, 55):
+    is_prime = True
+
+    for i in range(2, num):
+        if num % i == 0:
+            is_prime = False
+            break
+    
+    if is_prime:
+        next_prime = num
+        break
+
+if next_prime == m:
+    print("YES")
+else:
+    print("NO")
