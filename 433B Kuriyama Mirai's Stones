@@ -1,0 +1,39 @@
+#433B. Kuriyama Mirai's Stones
+t = int(input())
+nums = list(map(int, input().split()))
+ordered = sorted(nums)
+
+n = int(input())
+for j in range(n):
+    count = 0
+    v, l, r = list(map(int, input().split()))
+    if v == 1:
+        for i in range(l-1, r):
+            count += nums[i]
+        print(count)
+    else:
+        for i in range(l-1, r):
+            count += ordered[i]
+        print(count)
+
+
+#TLE SO I did
+
+t = int(input())
+nums = list(map(int, input().split()))
+ordered = sorted(nums)
+
+pref1 = [0] * (t + 1)
+pref2 = [0] * (t + 1)
+
+for i in range(t):
+    pref1[i + 1] = pref1[i] + nums[i]
+    pref2[i + 1] = pref2[i] + ordered[i]
+
+n = int(input())
+for j in range(n):
+    v, l, r = map(int, input().split())
+    if v == 1:
+        print(pref1[r] - pref1[l - 1])
+    else:
+        print(pref2[r] - pref2[l - 1])
