@@ -1,0 +1,23 @@
+#1352B. Same Parity Summands
+t = int(input())
+
+for i in range(t):
+    n, k = list(map(int, input().split()))
+    if n % 2 == 1:
+        num = n - k + 1 
+        if num % 2 == 0 or num <= 0:
+            print("NO")
+        else:
+            print("YES")
+            print((k - 1) * "1 " + str(num))
+
+    else:
+        num = n - (2 * (k - 1))
+        if num % 2 == 0 and num > 0:
+            print("YES")
+            print((k - 1) * "2 " + str(num))
+        elif (n - k + 1) % 2 == 1 and (n - k + 1) > 0:
+            print("YES")
+            print((k - 1) * "1 " + str(n - k + 1))
+        else:
+            print("NO")
