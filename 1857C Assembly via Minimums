@@ -1,0 +1,15 @@
+#1857C Assembly via Minimums
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    b = list(map(int, input().split()))
+    b.sort()
+
+    a = []
+    idx = 0
+    for step in range(n - 1, 0, -1):
+        a.append(b[idx])
+        idx += step
+    a.append(b[-1])
+
+    print(*a)
