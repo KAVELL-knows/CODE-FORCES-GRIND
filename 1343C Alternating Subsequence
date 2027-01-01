@@ -1,0 +1,19 @@
+#1343C. Alternating Subsequence
+t = int(input())
+for _ in range(t):
+    n = int(input())
+    a = list(map(int, input().split()))
+
+    total = 0
+    cur_max = a[0]
+
+    for x in a[1:]:
+        if (x > 0) == (cur_max > 0):
+            if x > cur_max:
+                cur_max = x
+        else:
+            total += cur_max
+            cur_max = x
+
+    total += cur_max
+    print(total)
